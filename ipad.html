@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="">
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="apple.css">
+    </head>
+
+    <body>
+       <div class="navbar">
+        <a href="index.html"><img src="img/logo_apple.svg" class="img" style="width: 24px; height: 24px;"></a>
+        <ul>
+            <li><a href="mac.html">Mac</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="macbookair.html">MacBook Air</a></li>
+                    <li>
+                    <li><a href="macbookpro.html">MacBook Pro</a></li>
+                    <li>
+                    <li><a href="imac.html">iMac</a></li>
+                    <li>
+                    <li><a href="macstudio.html">Mac Studio</a></li>
+                    <li>
+                    <li><a href="macmini.html">Mac mini</a></li>
+                    <li>
+                    <li><a href="macpro.html">Mac Pro</a></li>
+                </ul>
+            </li>
+            <li><a href="ipad.html">iPad</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="ipadpro.html">iPad Pro</a></li>
+                    <li><a href="ipadair.html">iPad Air</a></li>
+                    <li><a href="ipadair.html">iPad</a></li>
+                    <li><a href="ipadmini.html">iPad mini</a></li>
+                </ul>
+            </li>
+            <li><a href="iphone.html">iPhone</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="iphone17.html">iPhone 17</a></li>
+                    <li><a href="iphone16.html">iPhone 16</a></li>
+
+                </ul>
+            </li>
+            <li><a href="watch.html">Watch</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="watchseries11.html">Watch Series 11</a></li>
+                    <li><a href="watchultra.html">Watch Ultra</a></li>
+                </ul>
+            </li>
+            <li><a href="vision.html">Vision</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="visionpro.html">Vision Pro</a></li>
+                </ul>
+            </li>
+            <li><a href="airpods.html">AirPods</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="airpodspro.html">AirPods Pro</a></li>
+                    <li><a href="airpods.html">AirPods</a></li>
+                </ul>
+            </li>
+            <li><a href="tv.html">TV & Home</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="appletv.html">Apple TV</a></li>
+                    <li><a href="homepod.html">HomePod</a></li>
+                </ul>
+            </li>
+            <li><a href="entertainment.html">Entertainment</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="applearcade.html">Apple Arcade</a></li>
+                    <li><a href="applemusic.html">Apple Music</a></li>
+                    <li><a href="appletvplus.html">Apple TV+</a></li>
+                </ul>
+            </li>
+            <li><a href="accessories.html">Accessories</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="airtag.html">AirTag</a></li>
+                    <li><a href="cavi.html">Cavi e Adattatori</a></li>
+                    <li><a href="cover.html">Cover</a></li>
+                </ul>
+            </li>
+            <li><a href="support.html">Support</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="assistenza.html">Assistenza</a></li>
+                    <li><a href="garanzia.html">Garanzia</a></li>
+                </ul>
+            </li>
+
+            <li><a href="search.html"><img src="img/icons8-lente-d'ingrandimento-50.png" class="img"></a>
+                <ul style="padding-top:20px; align-items: center; justify-self: center;">
+                    <li><img src="img/icons8-lente-d'ingrandimento-50.png" class="img">
+                        <form action="text" style="display: inline-block; margin-left: 10px;">
+                            <input type="text" placeholder="Search" name="search">
+                        </form>
+                    </li>
+                </ul>
+            </li>
+            <li class="cart-menu"><a href="cart.html"><img src="img/icons8-carrello-24.png" class="img"></a>
+                <ul style="padding-top:20px;">
+                    <li>
+                        <h3 style="font-weight: bold;">Il tuo Carrello</h3>
+                        <h3>iPhone 17</h3>
+                        <div class="cart">
+                            <div class="contatore">0</div>
+
+                            <button onclick="cambiaContatore(this, -1)"
+                                style="height: 25px; background-color: lightblue;">-</button>
+                            <button onclick="resettaContatore(this)"
+                                style="height: 25px; background-color: lightblue;">Reset</button>
+                            <button onclick="cambiaContatore(this, 1)"
+                                style="height: 25px; background-color: lightblue;">+</button>
+
+
+
+                            <form action="checkbox">
+                                <input type="checkbox"><img src="img/iphone.png" style="width: 290px;">
+                            </form>
+                        </div>
+                        <h3><u>Rimuovi</u></h3>
+                        <div class="cart">
+                            <div class="contatore">0</div>
+
+                            <button onclick="cambiaContatore(this, -1)"
+                                style="height: 25px; background-color: lightblue; ">-</button>
+                            <button onclick="resettaContatore(this)"
+                                style="height: 25px; background-color: lightblue;">Reset</button>
+                            <button onclick="cambiaContatore(this, 1)"
+                                style="height: 25px; background-color: lightblue;">+</button>
+
+
+
+                            <form action="checkbox">
+                                <input type="checkbox"><img src="img/watch.png" style="width: 290px;">
+                            </form>
+                        </div>
+                        <h3><u>Rimuovi</u></h3>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="mac">
+    
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/ipadpro.svg">
+                <h4>iPad Pro</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/ipadair.svg"><br>
+                <h4>iPad Air</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/ipad.svg"> <br>
+                <h4>iPad</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/ipadmini.svg"><br>
+                <h4>ipad Mini</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/compare.svg"><br>
+                <h4>Compare</h4>
+            </a>
+        </div>
+
+        <div class="div"> <a href="#99"> <img src="img/ipad/pencil.svg"><br>
+                <h4>Apple Pencil</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/keyboard.svg"><br>
+                <h4>Keyboards</h4>
+            </a>
+
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/accessories.svg"><br>
+                <h4>Accessories</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/ipados26.svg"> <br>
+                <h4>iPad OS 26</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/ipad/shopipad.svg"><br>
+                <h4>Shop iPad</h4>
+            </a>
+
+        </div>
+    
+
+
+    </div>
+
+       <h1 style="padding-left:250px; padding-top: 70px; padding-bottom: 20px;">iPad</h1>
+
+       
+      
+
+    <script src="jquery-4.0.0.min.js"></script>
+
+
+    <div class="container-immagini">
+
+        <div class="imgsingola" id="air">
+            <img src="img/ipad/ipadpro1.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>iPad Pro</h3>
+            <h4><b></b></h4>
+
+            <h4>The ultimate iPad experience with the most advanced technology.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $999 or $83.25/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+
+        <div class="imgsingola" id="air">
+            <img src="img/ipad/ipadair1.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>iPad Air</h3>
+            <h4><b></b></h4>
+
+            <h4>Serious performance in a thin and light design.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $599 or $49.91/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola" id="imac">
+            <img src="img/ipad/ipad1.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>iPad</h3>
+            <h4><b></b></h4>
+
+            <h4>The colorful, all‑screen iPad for the things you do every day.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $349 or $29.08/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola" id="imac">
+            <img src="img/ipad/ipadmini1.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>iPad Mini</h3>
+            <h4><b></b></h4>
+
+            <h4>The colorful, all‑screen iPad for the things you do every day.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $349 or $29.08/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+    
+
+
+
+       
+    </div>
+
+    <script>
+        function cambiaContatore(btn, delta) {
+            const cart = btn.closest('.cart');
+            if (!cart) return;
+            const contEl = cart.querySelector('.contatore');
+            let valore = parseInt(contEl.textContent) || 0;
+            valore = valore + delta;
+            if (valore < 0) valore = 0;
+            contEl.textContent = valore;
+        }
+
+        function resettaContatore(btn) {
+            const cart = btn.closest('.cart');
+            if (!cart) return;
+            const contEl = cart.querySelector('.contatore');
+            contEl.textContent = 0;
+        }
+       
+         const btn = document.getElementById('Allproducts');
+        const btn1 = document.getElementById('laptops');
+        const btn2 = document.getElementById('desktops');
+        const btn3 = document.getElementById('displays');
+
+        btn.addEventListener('click', function() {
+            air.style.display = 'block';
+            imac.style.display = 'block';
+            studio.style.display = 'block';
+        });
+        btn1.addEventListener('click', function() {
+            document.style.display = 'block';
+                document.style.display = 'none';
+            document.style.display = 'none';
+        });
+        btn2.addEventListener('click', function() {
+            document.getElementById('air').style.display = 'none';  
+            document.getElementById('imac').style.display = 'block';
+            document.getElementById('studio').style.display = 'none';
+        });
+        btn3.addEventListener('click', function() {
+            document.getElementById('air').style.display = 'none';
+            document.getElementById('imac').style.display = 'none';
+            document.getElementById('studio').style.display = 'block';
+        });
+
+       
+
+    </script>
+    </body>

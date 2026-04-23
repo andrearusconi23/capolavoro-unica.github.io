@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="">
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="apple.css">
+    </head>
+
+    <body>
+         <div class="navbar">
+        <a href="index.html"><img src="img/logo_apple.svg" class="img" style="width: 24px; height: 24px;"></a>
+        <ul>
+            <li><a href="mac.html">Mac</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="macbookair.html">MacBook Air</a></li>
+                    <li>
+                    <li><a href="macbookpro.html">MacBook Pro</a></li>
+                    <li>
+                    <li><a href="imac.html">iMac</a></li>
+                    <li>
+                    <li><a href="macstudio.html">Mac Studio</a></li>
+                    <li>
+                    <li><a href="macmini.html">Mac mini</a></li>
+                    <li>
+                    <li><a href="macpro.html">Mac Pro</a></li>
+                </ul>
+            </li>
+            <li><a href="ipad.html">iPad</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="ipadpro.html">iPad Pro</a></li>
+                    <li><a href="ipadair.html">iPad Air</a></li>
+                    <li><a href="ipadair.html">iPad</a></li>
+                    <li><a href="ipadmini.html">iPad mini</a></li>
+                </ul>
+            </li>
+            <li><a href="iphone.html">iPhone</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="iphone17.html">iPhone 17</a></li>
+                    <li><a href="iphone16.html">iPhone 16</a></li>
+
+                </ul>
+            </li>
+            <li><a href="watch.html">Watch</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="watchseries11.html">Watch Series 11</a></li>
+                    <li><a href="watchultra.html">Watch Ultra</a></li>
+                </ul>
+            </li>
+            <li><a href="vision.html">Vision</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="visionpro.html">Vision Pro</a></li>
+                </ul>
+            </li>
+            <li><a href="airpods.html">AirPods</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="airpodspro.html">AirPods Pro</a></li>
+                    <li><a href="airpods.html">AirPods</a></li>
+                </ul>
+            </li>
+            <li><a href="tv.html">TV & Home</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="appletv.html">Apple TV</a></li>
+                    <li><a href="homepod.html">HomePod</a></li>
+                </ul>
+            </li>
+            <li><a href="entertainment.html">Entertainment</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="applearcade.html">Apple Arcade</a></li>
+                    <li><a href="applemusic.html">Apple Music</a></li>
+                    <li><a href="appletvplus.html">Apple TV+</a></li>
+                </ul>
+            </li>
+            <li><a href="accessories.html">Accessories</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="airtag.html">AirTag</a></li>
+                    <li><a href="cavi.html">Cavi e Adattatori</a></li>
+                    <li><a href="cover.html">Cover</a></li>
+                </ul>
+            </li>
+            <li><a href="support.html">Support</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="assistenza.html">Assistenza</a></li>
+                    <li><a href="garanzia.html">Garanzia</a></li>
+                </ul>
+            </li>
+
+            <li><a href="search.html"><img src="img/icons8-lente-d'ingrandimento-50.png" class="img"></a>
+                <ul style="padding-top:20px; align-items: center; justify-self: center;">
+                    <li><img src="img/icons8-lente-d'ingrandimento-50.png" class="img">
+                        <form action="text" style="display: inline-block; margin-left: 10px;">
+                            <input type="text" placeholder="Search" name="search">
+                        </form>
+                    </li>
+                </ul>
+            </li>
+            <li class="cart-menu"><a href="cart.html"><img src="img/icons8-carrello-24.png" class="img"></a>
+                <ul style="padding-top:20px;">
+                    <li>
+                        <h3 style="font-weight: bold;">Il tuo Carrello</h3>
+                        <h3>iPhone 17</h3>
+                        <div class="cart">
+                            <div class="contatore">0</div>
+
+                            <button onclick="cambiaContatore(this, -1)"
+                                style="height: 25px; background-color: lightblue;">-</button>
+                            <button onclick="resettaContatore(this)"
+                                style="height: 25px; background-color: lightblue;">Reset</button>
+                            <button onclick="cambiaContatore(this, 1)"
+                                style="height: 25px; background-color: lightblue;">+</button>
+
+
+
+                            <form action="checkbox">
+                                <input type="checkbox"><img src="img/iphone.png" style="width: 290px;">
+                            </form>
+                        </div>
+                        <h3><u>Rimuovi</u></h3>
+                        <div class="cart">
+                            <div class="contatore">0</div>
+
+                            <button onclick="cambiaContatore(this, -1)"
+                                style="height: 25px; background-color: lightblue; ">-</button>
+                            <button onclick="resettaContatore(this)"
+                                style="height: 25px; background-color: lightblue;">Reset</button>
+                            <button onclick="cambiaContatore(this, 1)"
+                                style="height: 25px; background-color: lightblue;">+</button>
+
+
+
+                            <form action="checkbox">
+                                <input type="checkbox"><img src="img/watch.png" style="width: 290px;">
+                            </form>
+                        </div>
+                        <h3><u>Rimuovi</u></h3>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="mac">
+        <style>
+
+        </style>
+        <div class="div">
+            <a href="#99"> <img src="img/watch/watch11.svg">
+                <h4>Apple Watch Series 11</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/watch/watch_se3.svg"><br>
+                <h4>Apple Watch SE 3</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/watch/ultra3.svg"> <br>
+                <h4>Apple Watch Ultra 3</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/watch/nikewatch.svg"><br>
+                <h4>Apple Watch Nike</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/watch/hermeswatch.svg"><br>
+                <h4>Apple Watch Hermès</h4>
+            </a>
+        </div>
+
+        <div class="div"> <a href="#99"> <img src="img/compare.svg"><br>
+                <h4>Compare</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/watch/bands.svg"><br>
+                <h4>Bands</h4>
+            </a>
+
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/watch/accessories.svg"><br>
+                <h4>Accessories</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/watch/applefitness.svg"> <br>
+                <h4>Apple Fitness+</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/watch/shopwatch.svg"><br>
+                <h4>Shop Watch</h4>
+            </a>
+
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/watch/watchos.svg"><br>
+                <h4>WatchOS 26</h4>
+            </a>
+
+        </div>
+
+
+    </div>
+
+       <h1 style="padding-left:250px; padding-top: 70px; padding-bottom: 50px;">Apple Watch</h1>
+
+        <div class="container-immagini">
+    <div class="imgsingola" id="air">
+                <img src="img/watch/serie11.png" alt="Immagine 1" class="immagine-allproducts" width="300">
+                <h3>Apple Watch Series 11</h3>
+                <h4><b></b></h4>
+
+                <h4>The ultimate way to<br>watch your health. </h4>
+
+                <h4 style="padding-bottom: 20px;">From $399 or $33.25/mo. for 12 mo.*</h4>
+                <div class="learnmore1">
+                    <h2>Learn more</h2>
+                </div>
+                <a href="#99">Buy ></a>
+
+            </div>
+
+<div class="imgsingola" id="imac">
+            <img src="img/watch/se3.png" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3> Apple Watch SE 3</h3>
+            <h4><b></b></h4>
+
+            <h4>Essential health features <br>at a great value.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $249 or $20.75/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+
+        <div class="imgsingola" id="air">
+            <img src="img/watch/ultra3.png" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>Apple Watch Ultra 3</h3>
+            <h4><b></b></h4>
+
+            <h4>The ultimate sports <br>and adventure watch.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $799 or $66.58/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+
+        
+        
+     
+
+
+
+
+    </div>
+
+    <script>
+        function cambiaContatore(btn, delta) {
+            const cart = btn.closest('.cart');
+            if (!cart) return;
+            const contEl = cart.querySelector('.contatore');
+            let valore = parseInt(contEl.textContent) || 0;
+            valore = valore + delta;
+            if (valore < 0) valore = 0;
+            contEl.textContent = valore;
+        }
+
+        function resettaContatore(btn) {
+            const cart = btn.closest('.cart');
+            if (!cart) return;
+            const contEl = cart.querySelector('.contatore');
+            contEl.textContent = 0;
+        }
+
+        const btn = document.getElementById('Allproducts');
+        const btn1 = document.getElementById('laptops');
+        const btn2 = document.getElementById('desktops');
+        const btn3 = document.getElementById('displays');
+
+        btn.addEventListener('click', function () {
+            air.style.display = 'block';
+            imac.style.display = 'block';
+            studio.style.display = 'block';
+        });
+        btn1.addEventListener('click', function () {
+            document.style.display = 'block';
+            document.style.display = 'none';
+            document.style.display = 'none';
+        });
+        btn2.addEventListener('click', function () {
+            document.getElementById('air').style.display = 'none';
+            document.getElementById('imac').style.display = 'block';
+            document.getElementById('studio').style.display = 'none';
+        });
+        btn3.addEventListener('click', function () {
+            document.getElementById('air').style.display = 'none';
+            document.getElementById('imac').style.display = 'none';
+            document.getElementById('studio').style.display = 'block';
+        });
+
+
+
+    </script>
+    </body>

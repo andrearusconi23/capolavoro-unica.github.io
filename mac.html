@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="apple.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="index.html"><img src="img/logo_apple.svg" class="img" style="width: 24px; height: 24px;"></a>
+        <ul>
+            <li><a href="mac.html">Mac</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="macbookair.html">MacBook Air</a></li>
+                    <li>
+                    <li><a href="macbookpro.html">MacBook Pro</a></li>
+                    <li>
+                    <li><a href="imac.html">iMac</a></li>
+                    <li>
+                    <li><a href="macstudio.html">Mac Studio</a></li>
+                    <li>
+                    <li><a href="macmini.html">Mac mini</a></li>
+                    <li>
+                    <li><a href="macpro.html">Mac Pro</a></li>
+                </ul>
+            </li>
+            <li><a href="ipad.html">iPad</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="ipadpro.html">iPad Pro</a></li>
+                    <li><a href="ipadair.html">iPad Air</a></li>
+                    <li><a href="ipadair.html">iPad</a></li>
+                    <li><a href="ipadmini.html">iPad mini</a></li>
+                </ul>
+            </li>
+            <li><a href="iphone.html">iPhone</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="iphone17.html">iPhone 17</a></li>
+                    <li><a href="iphone16.html">iPhone 16</a></li>
+
+                </ul>
+            </li>
+            <li><a href="watch.html">Watch</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="watchseries11.html">Watch Series 11</a></li>
+                    <li><a href="watchultra.html">Watch Ultra</a></li>
+                </ul>
+            </li>
+            <li><a href="vision.html">Vision</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="visionpro.html">Vision Pro</a></li>
+                </ul>
+            </li>
+            <li><a href="airpods.html">AirPods</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="airpodspro.html">AirPods Pro</a></li>
+                    <li><a href="airpods.html">AirPods</a></li>
+                </ul>
+            </li>
+            <li><a href="tv.html">TV & Home</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="appletv.html">Apple TV</a></li>
+                    <li><a href="homepod.html">HomePod</a></li>
+                </ul>
+            </li>
+            <li><a href="entertainment.html">Entertainment</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="applearcade.html">Apple Arcade</a></li>
+                    <li><a href="applemusic.html">Apple Music</a></li>
+                    <li><a href="appletvplus.html">Apple TV+</a></li>
+                </ul>
+            </li>
+            <li><a href="accessories.html">Accessories</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="airtag.html">AirTag</a></li>
+                    <li><a href="cavi.html">Cavi e Adattatori</a></li>
+                    <li><a href="cover.html">Cover</a></li>
+                </ul>
+            </li>
+            <li><a href="support.html">Support</a>
+                <ul style="padding-top:20px;">
+                    <li><a href="assistenza.html">Assistenza</a></li>
+                    <li><a href="garanzia.html">Garanzia</a></li>
+                </ul>
+            </li>
+
+            <li><a href="search.html"><img src="img/icons8-lente-d'ingrandimento-50.png" class="img"></a>
+                <ul style="padding-top:20px; align-items: center; justify-self: center;">
+                    <li><img src="img/icons8-lente-d'ingrandimento-50.png" class="img">
+                        <form action="text" style="display: inline-block; margin-left: 10px;">
+                            <input type="text" placeholder="Search" name="search">
+                        </form>
+                    </li>
+                </ul>
+            </li>
+            <li class="cart-menu"><a href="cart.html"><img src="img/icons8-carrello-24.png" class="img"></a>
+                <ul style="padding-top:20px;">
+                    <li>
+                        <h3 style="font-weight: bold;">Il tuo Carrello</h3>
+                        <h3>iPhone 17</h3>
+                        <div class="cart">
+                            <div class="contatore">0</div>
+
+                            <button onclick="cambiaContatore(this, -1)"
+                                style="height: 25px; background-color: lightblue;">-</button>
+                            <button onclick="resettaContatore(this)"
+                                style="height: 25px; background-color: lightblue;">Reset</button>
+                            <button onclick="cambiaContatore(this, 1)"
+                                style="height: 25px; background-color: lightblue;">+</button>
+
+
+
+                            <form action="checkbox">
+                                <input type="checkbox"><img src="img/iphone.png" style="width: 290px;">
+                            </form>
+                        </div>
+                        <h3><u>Rimuovi</u></h3>
+                        <div class="cart">
+                            <div class="contatore">0</div>
+
+                            <button onclick="cambiaContatore(this, -1)"
+                                style="height: 25px; background-color: lightblue; ">-</button>
+                            <button onclick="resettaContatore(this)"
+                                style="height: 25px; background-color: lightblue;">Reset</button>
+                            <button onclick="cambiaContatore(this, 1)"
+                                style="height: 25px; background-color: lightblue;">+</button>
+
+
+
+                            <form action="checkbox">
+                                <input type="checkbox"><img src="img/watch.png" style="width: 290px;">
+                            </form>
+                        </div>
+                        <h3><u>Rimuovi</u></h3>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="mac">
+        <style>
+
+        </style>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/air.svg">
+                <h4>Macbook Air</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/pro.svg"><br>
+                <h4>Macbook Pro</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/mac/imac.svg"> <br>
+                <h4>iMac</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/mac/studio.svg"><br>
+                <h4>Mac studio</h4>
+            </a>
+        </div>
+
+        <div class="div">
+            <a href="#99"> <img src="img/mac/mini.svg"><br>
+                <h4>Mac Mini</h4>
+            </a>
+        </div>
+
+        <div class="div"> <a href="#99"> <img src="img/mac/macpro.svg"><br>
+                <h4>Mac Pro</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/help.svg"><br>
+                <h4>Help Me Choose</h4>
+            </a>
+
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/compare.svg"><br>
+                <h4>Compare</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/dispaly.svg"><br>
+                <h4>Display</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/accessories.svg"> <br>
+                <h4>Accessories</h4>
+            </a>
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/tahoe.svg"><br>
+                <h4>Tahoe</h4>
+            </a>
+
+        </div>
+        <div class="div">
+            <a href="#99"> <img src="img/mac/shopmac.svg"><br>
+                <h4>Shop Mac</h4>
+            </a>
+
+        </div>
+
+
+    </div>
+
+    <h1 style="padding-left:250px; padding-top: 70px; padding-bottom: 20px;">Mac</h1>
+
+
+    <div class="boxcatalogo">
+        <div class="catalogomac" id="allproduct">
+            
+        <button id="allproducts"><h6 style="padding:0 10px;">All products</h6></button>
+        </div>
+                                 <div class="catalogomac" id="laptop">
+                            <button id="laptops"><h6 style="padding:0 10px;">Laptops</h6></button>
+                            </div>
+                            <div class="catalogomac" id="desktop">
+                            <button id="desktops"><h6 style="padding:0 10px;">Desktops</h6></button></div>
+                                <div class="catalogomac" id="dispaly">
+                            <button id="displays"><h6 style="padding:0 10px;">Displays</h6></button></div>
+        </div>
+      
+
+    
+
+
+    <div class="container-immagini">
+
+        <div class="imgsingola air">
+            <img src="img/mac/macair13-15.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>MacBook Air 13” and 15”</h3>
+            <h4><b>M4 chip</b></h4>
+
+            <h4>Strikingly thin and fast so you can work, play, or create anywhere.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $999 or $83.25/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+
+        <div class="imgsingola air">
+            <img src="img/mac/macbookpro14-16.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>MacBook Pro 14” and 16”</h3>
+            <h4><b>M5, M4 Pro, or M4 Max chip</b></h4>
+
+            <h4>The most advanced Mac laptops for demanding workflows.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $1599 or $133.25/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola imac">
+            <img src="img/mac/imac1.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>iMac</h3>
+            <h4><b>M4 chip</b></h4>
+
+            <h4>A stunning all-in-one desktop for creativity and productivity.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $1299 or $108.25/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola imac">
+            <img src="img/mac/macmini1.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>Mac Mini</h3>
+            <h4><b>M4 or M4 Pro chip</b></h4>
+
+            <h4>The mini-est, most affordable Mac with mighty performance.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $599 or $49.91/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola imac">
+            <img src="img/mac/studio.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>Mac Studio</h3>
+            <h4><b>M4 Max or M3 Ultra chip</b></h4>
+
+            <h4>Powerful performance and extensive connectivity for pro workflows.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $1999 or $166.58/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola imac">
+            <img src="img/mac/macpro.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>Mac Pro</h3>
+            <h4><b>M2 Ultra chip</b></h4>
+
+            <h4>A pro workstation with PCIe expansion for demanding workflows.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $6999 or $583.25/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola studio">
+            <img src="img/mac/studiodisplay.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>Studio Display</h3>
+            <h4><b>‎ </b></h4>
+
+            <h4>A 5K Retina display with stellar camera and audio.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $1599 or $133.25/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+        <div class="imgsingola studio">
+            <img src="img/mac/prodisplayxdr.jpg" alt="Immagine 1" class="immagine-allproducts" width="300">
+            <h3>Pro Display XDR</h3>
+            <h4><b>‎ </b></h4>
+
+            <h4>An advanced 6K XDR display for pro workflows.</h4>
+
+            <h4 style="padding-bottom: 20px;">From $4999 or $416.58/mo. for 12 mo.*</h4>
+            <div class="learnmore1">
+                <h2>Learn more</h2>
+            </div>
+            <a href="#99">Buy ></a>
+
+        </div>
+
+
+
+       
+    </div>
+<script src="jquery-4.0.0.min.js"></script>
+    <script>
+        function cambiaContatore(btn, delta) {
+            const cart = btn.closest('.cart');
+            if (!cart) return;
+            const contEl = cart.querySelector('.contatore');
+            let valore = parseInt(contEl.textContent) || 0;
+            valore = valore + delta;
+            if (valore < 0) valore = 0;
+            contEl.textContent = valore;
+        }
+
+        function resettaContatore(btn) {
+            const cart = btn.closest('.cart');
+            if (!cart) return;
+            const contEl = cart.querySelector('.contatore');
+            contEl.textContent = 0;
+        }
+       
+         
+
+      $('#laptops').on('click', function () {
+            $('.air').fadeIn(500);
+            $('.imac, .studio').fadeOut(500, function () {
+                
+            });
+        });
+         $('#displays').on('click', function () {
+            $('.studio').fadeIn(500);
+            $('.air, .imac').fadeOut(500, function () {
+                
+            });
+        });
+         $('#desktops').on('click', function () {
+            
+            $('.air, .studio').fadeOut(500, function () {
+                $('.imac').fadeIn(300);
+            });
+        });
+        $('#allproducts').on('click', function () {
+            $('.air' ).fadeIn(500);
+            $('.studio').fadeIn(500);
+            $( '.imac').fadeIn(500);
+});       
+
+    </script>
+</body>

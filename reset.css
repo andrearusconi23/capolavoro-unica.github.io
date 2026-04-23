@@ -1,0 +1,28 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+img{
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
+
+*, *::after, *::before{
+    box-sizing: border-box;
+}
+
+h4{
+    margin: 0px;
+   
+}
+button{
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+ul{
+    padding-left: 0;
+}
